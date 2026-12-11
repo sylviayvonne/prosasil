@@ -5,8 +5,7 @@ ONLINE SHOPPING — WINDOWS / XAMPP SETUP
 
 WHAT YOU NEED
 -------------
-XAMPP for Windows (https://www.apachefriends.org). You only need Apache
-running — no PHP, no MySQL, no Node.js. 
+XAMPP for Windows (https://www.apachefriends.org). 
 
 STEP-BY-STEP
 ------------
